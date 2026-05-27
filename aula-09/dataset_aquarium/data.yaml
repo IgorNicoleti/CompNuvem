@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 7
+names: ['black-hat', 'body', 'bodysurface', 'bodyunder', 'swimmer', 'umpire', 'white-hat']
+
+roboflow:
+  workspace: roboflow-100
+  project: aerial-pool
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/roboflow-100/aerial-pool/dataset/1
